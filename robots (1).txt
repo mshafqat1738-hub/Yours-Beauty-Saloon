@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mshafqat1738-hub.github.io/Yours-Beauty-Saloon/sitemap.xml
